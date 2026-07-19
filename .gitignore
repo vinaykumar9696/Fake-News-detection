@@ -1,0 +1,33 @@
+# Node dependencies
+node_modules/
+dist/
+dist-ssr/
+*.local
+
+# Python environment & cache
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Databases and Local Uploads
+backend/database.db
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# Compiled ML Models & Vectorizers
+backend/model.pkl
+backend/vectorizer.pkl
+backend/model_comparison.json
+
+# IDE Caches
+.vscode/
+.idea/
+.DS_Store
+*.log

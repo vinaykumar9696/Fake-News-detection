@@ -1,0 +1,12 @@
+Flask
+Flask-CORS
+pandas
+numpy
+scikit-learn
+nltk
+joblib
+beautifulsoup4
+requests
+pypdf
+python-docx
+textblob
